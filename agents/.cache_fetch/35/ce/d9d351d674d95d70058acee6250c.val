@@ -1,0 +1,806 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML+RDFa 1.0//EN" "http://www.w3.org/MarkUp/DTD/xhtml-rdfa-1.dtd"><html xmlns="http://www.w3.org/1999/xhtml" xmlns:og="http://opengraphprotocol.org/schema/" xmlns:fb="http://www.facebook.com/2008/fbml" xml:lang="en">
+    <head>
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="apple-itunes-app" content="app-id=1032035346">
+
+        <title>DVIDS - Indonesia Earthquake Relief</title>        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />        <meta property="og:type" content="article" /><meta property="og:site_name" content="DVIDS" /><meta property="fb:app_id" content="153015051394159" /><meta property="og:image" content="https://cdn.dvidshub.net/images/dvids_logo.svg" />        <meta name="twitter:site" content="@dvidshub" />
+        <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, minimum-scale=1.0">
+
+        <link rel='preconnect' href='https://siteassets.dvidshub.net' />
+        <link rel='preconnect' href='https://fonts.googleapis.com' crossorigin />
+        
+        <link rel="search" type="application/opensearchdescription+xml" title="DVIDSHub.net" href="//static.dvidshub.net/opensearch.xml" />
+        <link rel="shortcut icon" href="/favicon.ico" />
+        <link rel="apple-touch-icon" href="//static.dvidshub.net/images/apple-touch-icon.png" />
+
+                                                                                                                                                                                                <link href="https://fonts.googleapis.com/css?family=Roboto:400,400italic,500,500italic,700,700italic,300,300italic" media="screen" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/yui.pure.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/uikit.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/autocomplete.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/datepicker.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/tooltip.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/notify.almost-flat.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/slidenav.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/components/slideshow.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/font-awesome.min.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/site.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen, print" rel="preload" type="text/css" as="style" />
+<link href="https://siteassets.dvidshub.net/css/asset.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/dvids-slick-theme.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/slick.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/grid-view-default.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/grid-view-component.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="https://siteassets.dvidshub.net/css/search-results.css" media="screen, print" rel="stylesheet" type="text/css" />
+<link href="/rss/news" rel="alternate" type="application/rss+xml" title="DVIDS News" />
+<link href="/rss/image" rel="alternate" type="application/rss+xml" title="DVIDS Photos" />
+<link href="/rss/video" rel="alternate" type="application/rss+xml" title="DVIDS Video" />
+<link href="/rss/audio" rel="alternate" type="application/rss+xml" title="DVIDS Audio" />
+<link href="/rss/publication" rel="alternate" type="application/rss+xml" title="DVIDS Publications" />        
+        
+                                                                                                                                                                
+                                        <script type="text/javascript" src="https://siteassets.dvidshub.net/js/dvidshub-06a5c5f66b78d2f8e3a0b8e55081a5ef6cd19a65.js"></script>
+<script type="text/javascript">
+    //<![CDATA[
+            var V2CMS_Url = 'https://v2cms.dvidshub.net';
+            //]]>
+</script>
+<script type="text/javascript" src="https://siteassets.dvidshub.net/js/placeholders.min.js"></script>                    <script src="https://www.googletagmanager.com/gtag/js?id=G-YT82FJTERG" type="text/javascript" async></script>
+            <script type="text/javascript">
+    //<![CDATA[
+              window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        
+          gtag('config', 'G-YT82FJTERG');    //]]>
+</script>
+        <script type='text/javascript' src='https://platform-api.sharethis.com/js/sharethis.js#property=64346d6e2e43270019720e9a&product=inline-share-buttons' async='async'></script>
+    </head>
+
+    
+    <body>
+        <div id="fb-root"></div>
+        
+        
+        <!-- Begin Alert Banner -->
+        <div style="display:none;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                background-color:#4d0013;
+                color:#FFFFFF;
+                font-weight:bold;
+                font-size:24px"
+             align="center">
+
+            Maintenance window scheduled to begin at February 14th 2200 est. until 0400 est. February 15th        </div>
+        <!-- End Alert Banner -->
+
+        <nav class="uk-navbar" id="dvids_top_bar">
+            
+            <ul class="top_bar_ul" style="float: right">
+                                <span id="login_links" style="">
+                    <li class="uk-navbar-content uk-navbar-flip uk-hidden-medium uk-hidden-small" id="dvids_top_bar_right_2">
+                        <a href="/member/registration">REGISTER</a>
+                    </li>
+                    
+                                            <li class="uk-navbar-content uk-navbar-flip uk-hidden-medium uk-hidden-small" id="dvids_top_bar_right_1">
+                            <a href="/login" id="">LOGIN</a>
+                        </li>
+                                        
+                </span>
+                            </ul>
+
+                        <div class="uk-navbar-content" id="dvids_top_bar_search_wrapper">
+                <form id="dvids_top_bar_search_form" class="uk-search uk-autocomplete uk-margin-remove uk-display-inline-block" action="/search" method="get" data-uk-autocomplete>
+                        <input class="uk-search-field dvids_top_bar_search" type="search" name="q" placeholder="Search DVIDS..." style="font-family: Roboto, FontAwesome" value="">
+                        <input name="view" type="hidden" value="grid">
+                </form><!-- data-uk-search -->
+            </div>
+            
+        </nav>
+
+                    <div id="login_container">
+                <form id="loginform" action="#" class="uk-form">
+                    <fieldset>
+                        <div id="login_fields">
+                            <input id="login_email" type="text" class="email uk-width-1-1" placeholder="Your e-mail address" />
+                            <p>(e.g. yourname@email.com)</p>
+                            <input id="login_password" type="password" class="password uk-width-1-1" />
+                            <p class="left">
+                                <input id="login_remember_me" type="checkbox"/> <label for="login_remember_me">Remember me</label>
+                            </p>
+                            <p class="right">
+                                <a href="/forgotpassword">Forgot Password?</a>
+                            </p>
+                        </div>
+                        <ul id="login_errors" class="uk-width-1-1"></ul>
+                        <input type="submit" id="loginbtn" value="LOGIN NOW" class="uk-button uk-width-1-1" />
+                        
+<input type="hidden" name="csrf_token" value="a6ec1929b0e87ecd3f850610e4bf46df" id="csrf_token" />                    </fieldset>
+                </form>
+            </div>
+        
+        <div class="uk-container uk-container-center uk-margin-top uk-margin-large-bottom" >
+            <div class="uk-grid" id="dvids_logo_bar_container">
+                <div class="uk-width-small-1-1 uk-width-medium-1-1 uk-width-large-3-10">
+                        <a href="/" border="0"><img class="uk-float-left uk-hidden-small" id="dvids_logo" src="/images/dvids_logo_20_main.png" alt="Defense Visual Information Distribution Service Logo"></a>
+                        <a href="/" border="0"><img class="uk-float-left uk-hidden-medium uk-hidden-large" src="/images/dvids_mobile_menu_logo_main.png" style="max-width: 100px" alt="Defense Visual Information Distribution Service Logo"></a>
+                        <a href="#offcanvas-nav" id="dvids_mobile_nav_icon" class="uk-navbar-toggle uk-hidden-large" data-uk-offcanvas></a>
+                </div>
+                <div class="uk-hidden-small uk-hidden-medium uk-width-large-7-10">
+    <div class="pure-menu pure-menu-horizontal">
+        <ul class="pure-menu-list uk-float-right uk-hidden-medium uk-hidden-small" id="dvids_main_nav">
+                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/" id="menuLinkhome" class="pure-menu-link">Home</a>
+                    <ul class="pure-menu-children">
+                                                    <li class="pure-menu-item"><a href="/feature/SECDEFHegseth" class="pure-menu-link">SECRETARY OF WAR PETE HEGSETH</a></li>
+                                                    <li class="pure-menu-item"><a href="/cocom" class="pure-menu-link">Combatant Commands</a></li>
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/feature" id="menuLinkfeatures" class="pure-menu-link">Features</a>
+                    <ul class="pure-menu-children">
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover active">
+                    <a href="/search" id="menuLinkcontent" class="pure-menu-link">Content</a>
+                    <ul class="pure-menu-children">
+                                                    <li class="pure-menu-item"><a href="/search/2.0?type=image" class="pure-menu-link">Images</a></li>
+                                                    <li class="pure-menu-item"><a href="/search/2.0?type=video" class="pure-menu-link">Video</a></li>
+                                                    <li class="pure-menu-item"><a href="/search/2.0?type=news" class="pure-menu-link">News</a></li>
+                                                    <li class="pure-menu-item"><a href="/search/2.0?type=audio" class="pure-menu-link">Audio</a></li>
+                                                    <li class="pure-menu-item"><a href="/search/2.0?type=graphics" class="pure-menu-link">Graphics</a></li>
+                                                    <li class="pure-menu-item"><a href="/podcast" class="pure-menu-link">Podcasts</a></li>
+                                                    <li class="pure-menu-item"><a href="/publication" class="pure-menu-link">Publications</a></li>
+                                                    <li class="pure-menu-item"><a href="/webcast" class="pure-menu-link">Webcasts</a></li>
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/portfolio" id="menuLinkstories" class="pure-menu-link">Stories</a>
+                    <ul class="pure-menu-children">
+                                                    <li class="pure-menu-item"><a href="/portfolio" class="pure-menu-link">Storytellers</a></li>
+                                                    <li class="pure-menu-item"><a href="/awards/guidelines" class="pure-menu-link">Media Awards</a></li>
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/jointhometownnewsservice" id="menuLinkhometown" class="pure-menu-link">Hometown News</a>
+                    <ul class="pure-menu-children">
+                                                    <li class="pure-menu-item"><a href="/jointhometownnewsservice/map" class="pure-menu-link">Releases</a></li>
+                                                    <li class="pure-menu-item"><a href="/map" class="pure-menu-link">Hometown Heroes</a></li>
+                                                    <li class="pure-menu-item"><a href="/holiday" class="pure-menu-link">Holiday Greetings Map</a></li>
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/unit" id="menuLinkunits" class="pure-menu-link">Units</a>
+                    <ul class="pure-menu-children">
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/alerts" id="menuLinknewswire" class="pure-menu-link">Newswire</a>
+                    <ul class="pure-menu-children">
+                                            </ul>
+                </li>
+                                            <li class="pure-menu-item pure-menu-allow-hover ">
+                    <a href="/mediarequest" id="menuLinkmedia" class="pure-menu-link">Media Requests</a>
+                    <ul class="pure-menu-children">
+                                                    <li class="pure-menu-item"><a href="/mediarequest" class="pure-menu-link">Create Request</a></li>
+                                                    <li class="pure-menu-item"><a href="/mediarequest/presskit" class="pure-menu-link">Media Press Kit</a></li>
+                                            </ul>
+                </li>
+                                                </ul>
+    </div>
+</div>            </div>
+        </div><!--/uk-container-->
+        
+        <!-- Off Canvase Mobile Nav / keep at the bottom of body -->
+<div id="offcanvas-nav" class="uk-offcanvas">
+    <div class="uk-offcanvas-bar uk-offcanvas-bar-flip">
+        <ul class="uk-nav uk-nav-offcanvas uk-nav-parent-icon" data-uk-nav>
+            <li class="dvids_modile_menu_header" style="text-align: center;">
+                <img src="/images/dvids_mobile_menu_logo.png" style="max-width: 100px" alt="DVIDS Mobile Logo">
+            </li>
+            
+            <li class="login_links_mobile" style="display: none"><a href="/member/registration">REGISTER</a></li>
+            <li class="login_links_mobile" style="display: none"><a href="/auth/login" id="login">LOGIN</a></li>
+
+            <li class="login_current_mobile" style="display: none"><a href="https://cms.dvidshub.net/direct">DVIDS DIRECT</a></li>
+            <li class="login_current_mobile" style="display: none"><a href="https://cms.dvidshub.net">ADMIN</a></li>
+            <li class="login_current_mobile" style="display: none"><a href="/member/options">OPTIONS</a></li>
+            <li class="login_current_mobile" style="display: none"><a href="/mediagallery/index" id="my_downloads_link">MY ALBUMS</a></li>
+            <li class="login_current_mobile" style="display: none"><a href="#" class="logout">LOGOUT</a></li>
+
+                            <li class="uk-nav-header"><a href="/">Home</a></li>
+                                    <li><a href="/feature/SECDEFHegseth">SECRETARY OF WAR PETE HEGSETH</a></li>
+                                    <li><a href="/cocom">Combatant Commands</a></li>
+                                             <li class="uk-nav-header"><a href="/feature">Features</a></li>
+                                             <li class="uk-nav-header"><a href="/search">Content</a></li>
+                                    <li><a href="/search/2.0?type=image">Images</a></li>
+                                    <li><a href="/search/2.0?type=video">Video</a></li>
+                                    <li><a href="/search/2.0?type=news">News</a></li>
+                                    <li><a href="/search/2.0?type=audio">Audio</a></li>
+                                    <li><a href="/search/2.0?type=graphics">Graphics</a></li>
+                                    <li><a href="/podcast">Podcasts</a></li>
+                                    <li><a href="/publication">Publications</a></li>
+                                    <li><a href="/webcast">Webcasts</a></li>
+                                             <li class="uk-nav-header"><a href="/portfolio">Stories</a></li>
+                                    <li><a href="/portfolio">Storytellers</a></li>
+                                    <li><a href="/awards/guidelines">Media Awards</a></li>
+                                             <li class="uk-nav-header"><a href="/jointhometownnewsservice">Hometown News</a></li>
+                                    <li><a href="/jointhometownnewsservice/map">Releases</a></li>
+                                    <li><a href="/map">Hometown Heroes</a></li>
+                                    <li><a href="/holiday">Holiday Greetings Map</a></li>
+                                             <li class="uk-nav-header"><a href="/unit">Units</a></li>
+                                             <li class="uk-nav-header"><a href="/alerts">Newswire</a></li>
+                                             <li class="uk-nav-header"><a href="/mediarequest">Media Requests</a></li>
+                                    <li><a href="/mediarequest">Create Request</a></li>
+                                    <li><a href="/mediarequest/presskit">Media Press Kit</a></li>
+                                             <li class="uk-nav-header"><a href="/about">About DVIDS</a></li>
+                                    <li><a href="/about/contactus">Contact Us</a></li>
+                                    <li><a href="/about/privacy">Privacy &amp; Security</a></li>
+                                    <li><a href="/about/faq">FAQs</a></li>
+                                    <li><a href="/about/copyright">Copyright Information</a></li>
+                                    <li><a href="/about/accessibility">Accessibility Information</a></li>
+                                    <li><a href="/about/contactweb">Customer Service</a></li>
+                                     </ul>
+    </div>
+</div>
+<!-- / Off Canvase Mobile Nav -->
+
+<script>
+    $( document ).ready(function() {
+
+    /* Main Menu .selected class toggle
+    --------------------------------------------------------------------- */
+
+    // remove all .selected classes when clicked anywhere
+    hide = true;
+    $('body').on("click", function () {
+        if (hide) $('#dvids_main_nav button').removeClass('selected');
+        hide = true;
+    });
+
+    // add and remove .selected
+    $('body').on('click', '#dvids_main_nav button', function () {
+
+        var self = $(this);
+
+        if (self.hasClass('selected')) {
+            $('#dvids_main_nav button').removeClass('selected');
+            return false;
+        }
+
+        $('#dvids_main_nav button').removeClass('selected');
+
+        self.toggleClass('selected');
+        hide = false;
+    });
+
+});
+</script>        
+        <div id="body_content">
+            <noscript>
+<div id="noscript-warning" style="
+     background-color: #AE0000;
+     color: #FFFFFF;
+     font-family: sans-serif;
+     font-size: 120%;
+     font-weight: bold;
+     left: 0;
+     padding: 5px 0;
+     position: fixed;
+     text-align: center;
+     top: 0;
+     width: 100%;
+     z-index: 101;
+     ">DVIDS Hub works best with JavaScript enabled</div>
+</noscript>
+            <!-- Main Body Content -->
+<div class="uk-container uk-container-center dvids_main_content uk-clearfix asset_index">
+
+    <div class="uk-grid">
+        <div class="uk-width-10-10 uk-width-small-10-10 uk-width-medium-7-10 uk-width-large-7-10">
+            <h2 class="featured-asset">INDONESIA EARTHQUAKE RELIEF</h2>
+        </div>
+        <div class="uk-width-10-10 uk-width-small-10-10 uk-width-medium-3-10 uk-width-large-3-10" style="text-align: right; padding-right: 7px;"><!-- uk-hidden-small -->
+    <!-- Go to www.platform.sharethis.com/inline-share-buttons to customize your tools -->
+    <div class="sharethis-inline-share-buttons" style="min-height: 40px;"></div>
+</div>    </div>
+    
+    <div class="uk-grid">
+
+        <div class="uk-width-10-10 uk-width-small-10-10 uk-width-medium-3-10 uk-width-large-3-10 feature_image_container"
+             style="padding-bottom: 1.5em">
+                            <img alt="Indonesia Earthquake Relief" height="" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/features/banner_3729/360w_q75.jpg" title="Indonesia Earthquake Relief" width="360" />                    </div>
+
+        <div class="uk-width-10-10 uk-width-small-10-10 uk-width-medium-7-10 uk-width-large-7-10 side_bar_container">
+            <div class="uk-panel uk-panel-box feature_panel">
+                <div class="uk-grid">
+                    <div class="uk-width-1-1">
+                        <h3 style="font-weight: 700;">Indonesia Earthquake Relief                        <span style="font-size: 13px;"> &nbsp;
+                                                        <a href="/rss/feature/3729"
+                               title="RSS Feed for Indonesia Earthquake Relief"
+                               data-uk-tooltip><i class="fa fa-rss"></i></a> &nbsp;
+                            <a href="mailto:?subject=DVIDS Indonesia Earthquake Relief Subscription Invitation&body=You%27ve been sent an invitation to create a DVIDS Subscription.%0A%0A
+        DVIDS Subscriptions allow you to receive an email when a feature page, such as Indonesia Earthquake Relief, receives new video, images, news and other media.  Please follow the link below to register with DVIDS and to start receiving your email notifications.%0A%0A
+        https://www.dvidshub.net/alerts/features/3729%0A%0A
+        To learn more about DVIDS, please follow https://www.dvidshub.net/about." title="Send Invitation to Subscribe" data-uk-tooltip><i class="fa fa-envelope-o"></i></a>
+                        </span></h3>
+                        <div class="buttons-wrapper" style="position: relative">
+                            <div style="float:left">        
+        <div class="subscribe-wrapper">
+            <a id="3729" alert_type="features" class="subscribe-button  newswire-subscribe " href="/alerts/features/3729" style="text-decoration: none;border: none;" data-uk-tooltip="{pos:'bottom'}" title="Subscribe to Indonesia Earthquake Relief">
+                <span class="bell" style="display: inline-block"><img alt="" class="subscribe-button-icon" src="https://cdn.dvidshub.net/images/subscribe-button-icon.png" /></span>
+                <span class="checkmark" style="display: none">&#10004;</span>
+                <span class="x" style="display: none">&#10007;</span>
+                                    <span class="subscribe-text">Subscribe</span>
+                            </a><div class="subscribed-count">0</div>        </div>
+
+        <script>
+        if (quickSubscribeIncluded == undefined) {
+        var quickSubscribeIncluded = true; // only include this code ONCE per page
+        $(document).ready(function() {
+
+            $("a.newswire-subscribe").click(function(event) {
+                event.preventDefault();
+                var element = $(this);
+                var searchTerm = element.attr("id");
+                var searchType = element.attr("alert_type");
+                var href = element.attr("href");
+                var subscribed = parseInt(element.siblings('div.subscribed-count').html());
+                $.ajax({
+                    type: "POST",
+                    url: "/alerts/quicksubscribe",
+                    context: this,
+                    data: {
+                        searchTerm: searchTerm,
+                        searchType: searchType
+                    },
+                    success: function(data) {
+                        if (data == "please login") {
+                            window.location.href = href;
+                        } else if (data.result == "error") {
+                            UIkit.notify(data.message, {status:'danger', timeout : 0});
+                        } else if (data.result == "success" && data.message == "unsubscribed") {
+                            element.removeClass("subscribed").removeClass("unsubscribe");
+                            element.find("span.subscribe-text").html("Subscribe");
+                            element.siblings('div.subscribed-count').html(subscribed - 1);
+                            element.find("span.bell").show(); element.find("span.checkmark, span.x").hide();
+                        } else if (data.result == "success" && data.message == "subscribed") {
+                            element.addClass("subscribed");
+                            element.find("span.subscribe-text").html("Subscribed");
+                            element.siblings('div.subscribed-count').html(subscribed + 1);
+                            element.find("span.bell").hide(); element.find("span.checkmark").show();
+                        }
+                    }
+                });
+            });
+            
+            $(document).on("mouseenter", "a.newswire-subscribe.subscribed", function(event) {
+                $(this).addClass("unsubscribe");
+                $(this).find("span.subscribe-text").html("Unsubscribe");
+                $(this).find("span.x").show(); $(this).find("span.checkmark").hide();
+            });
+            $(document).on("mouseleave", "a.newswire-subscribe.subscribed", function(event) {
+                $(this).removeClass("unsubscribe");
+                $(this).find("span.subscribe-text").html("Subscribed");
+                $(this).find("span.x").hide(); $(this).find("span.checkmark").show();
+            });
+            
+        });
+        }
+        </script>
+        
+        </div>
+
+                            <div class="mrequest-btn-wrapper" style="float:left">
+                                <a class="mrequest-button"
+                                   href="/mediarequest?feature=3729"><span
+                                            class="subscribe-text">Media Request</span></a>
+                            </div>
+
+                        </div>
+
+                        <div class="clear"></div>
+                                                    <!-- Had to implement this way to avoid the 1 at the end -->
+                            <p>The Department of Defense is in support of U.S. Agency for International Development’s efforts to deliver critical relief supplies to earthquake-affected areas in Indonesia. The September 28 earthquake and tsunami followed a series of powerful earthquakes that hit Indonesia’s Lombok and Sumbawa Islands in July and August. These tremors damaged 85,000 houses and displaced 435,000 people. The United States remains committed to helping the people of Indonesia.</p>
+                                            </div>
+                </div>
+            </div>
+        </div>
+    </div><!-- end top grid -->
+    
+
+
+    <div>
+        <form id="searchform" method="get" action="/search/" class="uk-form uk-search">
+            <input aria-label="Search by keyword within feature using alphanumeric characters" pattern="[\w\d\s]+" type="search" name="q" id="search" placeholder="Search" value="" style="min-width: 300px; height: 33px; display: flex">
+                            <input type="hidden" name="filter[tags][]" value="indonesiaearthquakerelief">
+                        <input type="hidden" name="filter[date]" value="20181004-20181031">
+        </form>
+    </div>
+
+    <div class="uk-grid uk-grid-divider dynamic_col_grid three_col_grid column_layout" data-uk-grid-margin>
+                    <div class="uk-width-1-1 uk-width-small-1-1 uk-width-medium-1-3 uk-width-large-1-3">
+            <h2 class="col_header">Top Images</h2>
+                
+            
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4824240/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="assetLink">
+                        <img alt="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1810/4824240/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4824240/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesian Humanitarian Relief Expands...</h4></a>
+                                            <div class="uk-comment-meta">10.06.2018 | Photo by <a href="/portfolio/1104055/james-may">Master Sgt. James May</a></div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force Staff Sgt. Holly Yancey, 36th Mobility Response Squadron aerial porter supervisor, at Andersen Air Force Base, Guam uses a forklift...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4824242/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian relief expands with Multinational Support, Efforts" class="assetLink">
+                        <img alt="Indonesian Humanitarian relief expands with Multinational Support, Efforts" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1810/4824242/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4824242/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian relief expands with Multinational Support, Efforts" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesian Humanitarian relief expands...</h4></a>
+                                            <div class="uk-comment-meta">10.10.2018 | Photo by <a href="/portfolio/1104055/james-may">Master Sgt. James May</a></div>
+                                    </header>
+                <div class="uk-comment-body">Hundreds of displaced people from Indonesia prepare to board an Indonesian C-130 aircraft in Palu, Indonesia Oct. 10, 2018. Thousands were...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4803734/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetLink">
+                        <img alt="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1810/4803734/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4803734/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetTitle">
+                        <h4 class="uk-comment-title ">U.S. and Indonesian Relief Efforts...</h4></a>
+                                            <div class="uk-comment-meta">10.07.2018 | Photo by <a href="/portfolio/1104055/james-may">Master Sgt. James May</a></div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force Tech Sgt. Eliezer Ribeiro, 36th Contingency Response Group vehicle maintenance NCO in charge at Andersen Air Force Base, helps...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4803660/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetLink">
+                        <img alt="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1810/4803660/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4803660/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetTitle">
+                        <h4 class="uk-comment-title ">U.S. and Indonesian Relief Efforts...</h4></a>
+                                            <div class="uk-comment-meta">10.06.2018 | Photo by <a href="/portfolio/1104055/james-may">Master Sgt. James May</a></div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force aerial porters assigned to the 36th Contingency Response Group Andersen Air Force Base, Guam, prepare and inspect cargo at the...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  hide-asset">
+                <header class="uk-comment-header">
+                    <a href="/image/4824233/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="assetLink">
+                        <img alt="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1810/4824233/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4824233/indonesian-humanitarian-relief-expands-with-multinational-support-efforts" title="Indonesian Humanitarian Relief Expands with Multinational Support, Efforts" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesian Humanitarian Relief Expands...</h4></a>
+                                            <div class="uk-comment-meta">10.10.2018 | Photo by <a href="/portfolio/1104055/james-may">Master Sgt. James May</a></div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force Staff Sgt. Michael Mendes, 36th Mobility Response Squadron loadmaster, assists an Indonesian soldier and child with instructions...</div>
+            </article>
+
+                                
+        
+                                <a class="uk-button uk-width-1-1 uk-button-large" href="/search/2.0?q=indonesiaearthquakerelief&amp;dateStart=2018-10-04&amp;dateEnd=2018-10-31&amp;tagSearch=true">More Images</a>
+                        </div>
+            
+                    
+        
+                    <div class="uk-width-1-1 uk-width-small-1-1 uk-width-medium-1-3 uk-width-large-1-3">
+            <h2 class="col_header">17 Featured Videos</h2>
+                
+            
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/video/635743/indonesia-earthquake-relief-pallet-build-time-lapse" title="Indonesia Earthquake Relief: Pallet Build Time-lapse" class="assetLink">
+                        <img alt="Indonesia Earthquake Relief: Pallet Build Time-lapse" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/1810/635743/360x225_q95.jpg" width="360" /></a>
+                    <a href="/video/635743/indonesia-earthquake-relief-pallet-build-time-lapse" title="Indonesia Earthquake Relief: Pallet Build Time-lapse" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesia Earthquake Relief: Pallet Build...</h4></a>
+                                            <div class="uk-comment-meta">10.23.18 | MSgt Michael Davis | 374AW-PA</div>
+                                    </header>
+                <div class="uk-comment-body">Time-lapse of U.S. Air Force personnel working alongside foreign militaries to build pallets containing critical supplies and resources at...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/video/635419/indonesia-earthquake-relief-with-titles9" title="Indonesia Earthquake Relief (with titles9" class="assetLink">
+                        <img alt="Indonesia Earthquake Relief (with titles9" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/1810/635419/360x225_q95.jpg" width="360" /></a>
+                    <a href="/video/635419/indonesia-earthquake-relief-with-titles9" title="Indonesia Earthquake Relief (with titles9" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesia Earthquake Relief (with titles9</h4></a>
+                                            <div class="uk-comment-meta">10.26.18 | MSgt Michael Davis | 374AW-PA</div>
+                                    </header>
+                <div class="uk-comment-body">The U.S. Air Force deployed C-130s and military personnel 
+to Indonesia in support of USAID's efforts to deliver relief supplies to the
+people...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/video/635404/indonesia-earthquake-relief" title="Indonesia Earthquake Relief" class="assetLink">
+                        <img alt="Indonesia Earthquake Relief" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/1810/635404/360x225_q95.jpg" width="360" /></a>
+                    <a href="/video/635404/indonesia-earthquake-relief" title="Indonesia Earthquake Relief" class="assetTitle">
+                        <h4 class="uk-comment-title ">Indonesia Earthquake Relief</h4></a>
+                                            <div class="uk-comment-meta">10.26.18 | MSgt Michael Davis | 374AW-PA</div>
+                                    </header>
+                <div class="uk-comment-body">The U.S. Air Force deployed C-130s and military personnel to Indonesia in support 
+of USAID's efforts to deliver relief supplies to the people...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/video/635407/pacaf-airmen-support-indonesia-disaster-relief-effort" title="PACAF Airmen Support Indonesia Disaster Relief Effort" class="assetLink">
+                        <img alt="PACAF Airmen Support Indonesia Disaster Relief Effort" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/1810/635407/360x225_q95.jpg" width="360" /></a>
+                    <a href="/video/635407/pacaf-airmen-support-indonesia-disaster-relief-effort" title="PACAF Airmen Support Indonesia Disaster Relief Effort" class="assetTitle">
+                        <h4 class="uk-comment-title ">PACAF Airmen Support Indonesia Disaster...</h4></a>
+                                            <div class="uk-comment-meta">10.26.18 | MSgt Michael Davis | 374AW-PA</div>
+                                    </header>
+                <div class="uk-comment-body">The U.S. Air Force deployed C-130s and military personnel from Yokota Air
+Base, Japan and Andersen Air Base, Guam to Indonesia in support of...</div>
+            </article>
+
+                                
+        
+                                <a class="uk-button uk-width-1-1 uk-button-large" href="/search/2.0?q=indonesiaearthquakerelief&amp;type=video&amp;dateStart=2018-10-04&amp;dateEnd=2018-10-31&amp;tagSearch=true">More Videos</a>
+                        </div>
+            
+                    
+        
+                    <div class="uk-width-1-1 uk-width-small-1-1 uk-width-medium-1-3 uk-width-large-1-3">
+            <h2 class="col_header">96 Featured Images</h2>
+                
+            
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4925132/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetLink">
+                        <img alt="36th CRG brings relief, inspiration after devastation" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1811/4925132/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4925132/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetTitle">
+                        <h4 class="uk-comment-title ">36th CRG brings relief, inspiration after...</h4></a>
+                                            <div class="uk-comment-meta">10.13.18 | MSgt James May | 36WPA</div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force members assigned to the 36th Contingency Response Group Andersen Air Force Base, Guam, separate cargo straps and build pallets in...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4925052/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetLink">
+                        <img alt="36th CRG brings relief, inspiration after devastation" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1811/4925052/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4925052/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetTitle">
+                        <h4 class="uk-comment-title ">36th CRG brings relief, inspiration after...</h4></a>
+                                            <div class="uk-comment-meta">10.12.18 | MSgt James May | 36WPA</div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force Tech. Sgt. Chad Davis, 36th Mobility Response Squadron command and control operator, at Andersen Air Force Base, Guam shakes hand...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4925049/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetLink">
+                        <img alt="36th CRG brings relief, inspiration after devastation" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1811/4925049/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4925049/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetTitle">
+                        <h4 class="uk-comment-title ">36th CRG brings relief, inspiration after...</h4></a>
+                                            <div class="uk-comment-meta">10.31.18 | MSgt James May | 36WPA</div>
+                                    </header>
+                <div class="uk-comment-body">36th Contingency Response Group members from Andersen Air Force Base, Guam offload relief supplies from a U.S. Air Force C-130J Super Hercules...</div>
+            </article>
+
+                                
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/image/4925029/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetLink">
+                        <img alt="36th CRG brings relief, inspiration after devastation" class="" height="225" src="https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/1811/4925029/360x225_q95.jpg" width="360" /></a>
+                    <a href="/image/4925029/36th-crg-brings-relief-inspiration-after-devastation" title="36th CRG brings relief, inspiration after devastation" class="assetTitle">
+                        <h4 class="uk-comment-title ">36th CRG brings relief, inspiration after...</h4></a>
+                                            <div class="uk-comment-meta">10.31.18 | MSgt James May | 36WPA</div>
+                                    </header>
+                <div class="uk-comment-body">U.S. Air Force Staff Sgt. Keaton Truman, 36th Mobility Response Squadron crew chief, at Andersen Air Force Base, Guam, offloads a truck from an...</div>
+            </article>
+
+                                
+        
+                                <a class="uk-button uk-width-1-1 uk-button-large" href="/search/2.0?q=indonesiaearthquakerelief&amp;dateStart=2018-10-04&amp;dateEnd=2018-10-31&amp;tagSearch=true">More Images</a>
+                        </div>
+            
+                    
+        
+                    <div class="uk-width-1-1 uk-width-small-1-1 uk-width-medium-1-3 uk-width-large-1-3">
+            <h2 class="col_header">1 Featured Stories</h2>
+                
+            
+                  
+            <article class="uk-comment  ">
+                <header class="uk-comment-header">
+                    <a href="/news/295691/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetLink">
+                        </a>
+                    <a href="/news/295691/us-and-indonesian-relief-efforts-provide-hope-future" title="U.S. and Indonesian Relief Efforts Provide Hope, Future" class="assetTitle">
+                        <h4 class="uk-comment-title ">U.S. and Indonesian Relief Efforts...</h4></a>
+                                            <div class="uk-comment-meta">10.08.18 | MSgt James May | 36WPA</div>
+                                    </header>
+                <div class="uk-comment-body">PALU, Indonesia -- U.S. Indo-Pacific Command sent three C-130 Hercules and aircrew from Yokota Air Base, Japan, and nearly 30 members from the...</div>
+            </article>
+
+                                
+        
+                                </div>
+            
+                    
+        
+            </div><!-- end dynamic_col_grid -->
+
+</div><!--/dvids_main_content-->
+            <div id="dvids_footer_container">
+    <div class=" dvids_footer_content">
+        <div class="dvids_footer_content_left">
+            <div class="footer-left-cell col-1 uk-width-1-4">
+
+                <h4>DVIDS Control Center</h4>
+                <ul class="dvids_footer_ul">
+                    <li><a class="dvids_footer_link" href="#">404-282-1450</a></li>
+                    <!-- <li><a class="dvids_footer_link" href="mailto:dma.enterprise-customer-services@mail.mil" alt="Customer Service Email">dma.enterprise-customer-services@mail.mil</a></li> -->
+                </ul>
+
+                <h4>Web Support</h4>
+                <ul class="dvids_footer_ul">
+                     <li><a class="dvids_footer_link" href="mailto:dvidsservicedesk@dvidshub.net" alt="Web Support Email">dvidsservicedesk@dvidshub.net</a></li>
+                </ul>
+
+                <h4>Customer Service</h4>
+                <ul class="dvids_footer_ul">
+                    <li><a class="dvids_footer_link" href="#">1-888-743-4662</a></li>
+                    <li><a class="dvids_footer_link" href="mailto:dma.enterprise-customer-services@mail.mil" alt="Customer Service Email">dma.enterprise-customer-services@mail.mil</a></li>
+                </ul>
+
+                                                <h4><a href="/feature" alt="Features">Features</a></h4>
+                
+
+                                                                                <h4><a href="/unit" alt="Units">Units</a></h4>
+                
+
+                
+            </div>
+            <div class="footer-left-cell col-2 uk-width-1-4">
+                                                                                <h4><a href="/alerts" alt="Newswire">Newswire</a></h4>
+                
+
+                                                                                <h4><a href="/about" alt="About DVIDS">About DVIDS</a></h4>
+                                    <ul class="dvids_footer_ul">
+                                                                                    <li><a href="/about/contactus" alt="Contact Us">Contact Us</a></li>
+                                                                                                                <li><a href="/about/privacy" alt="Privacy &amp; Security">Privacy &amp; Security</a></li>
+                                                                                                                <li><a href="/about/faq" alt="FAQs">FAQs</a></li>
+                                                                                                                <li><a href="/about/copyright" alt="Copyright Information">Copyright Information</a></li>
+                                                                                                                <li><a href="/about/accessibility" alt="Accessibility Information">Accessibility Information</a></li>
+                                                                                                                <li><a href="/about/contactweb" alt="Customer Service">Customer Service</a></li>
+                                                                        </ul>
+                
+
+                                                                                <h4><a href="/mediarequest" alt="Media Requests">Media Requests</a></h4>
+                                    <ul class="dvids_footer_ul">
+                                                                                    <li><a href="/mediarequest" alt="Create Request">Create Request</a></li>
+                                                                                                                <li><a href="/mediarequest/presskit" alt="Media Press Kit">Media Press Kit</a></li>
+                                                                        </ul>
+                
+
+                                                                                <h4><a href="/jointhometownnewsservice" alt="Hometown News">Hometown News</a></h4>
+                                    <ul class="dvids_footer_ul">
+                                                                                    <li><a href="/jointhometownnewsservice/map" alt="Releases">Releases</a></li>
+                                                                                                                <li><a href="/map" alt="Hometown Heroes">Hometown Heroes</a></li>
+                                                                                                                <li><a href="/holiday" alt="Holiday Greetings Map">Holiday Greetings Map</a></li>
+                                                                        </ul>
+                
+
+                                                                                <h4><a href="/portfolio" alt="Stories">Stories</a></h4>
+                                    <ul class="dvids_footer_ul">
+                                                                                    <li><a href="/portfolio" alt="Storytellers">Storytellers</a></li>
+                                                                                                                <li><a href="/awards/guidelines" alt="Media Awards">Media Awards</a></li>
+                                                                        </ul>
+                
+
+                
+            </div>
+            <div class="footer-left-cell col-3 uk-width-1-4">
+                                                                                <h4><a href="/search" alt="Content">Content</a></h4>
+                                    <ul class="dvids_footer_ul">
+                                                                                    <li><a href="/search/2.0?type=image" alt="Images">Images</a></li>
+                                                                                                                <li><a href="/search/2.0?type=video" alt="Video">Video</a></li>
+                                                                                                                <li><a href="/search/2.0?type=news" alt="News">News</a></li>
+                                                                                                                <li><a href="/search/2.0?type=audio" alt="Audio">Audio</a></li>
+                                                                                                                <li><a href="/search/2.0?type=graphics" alt="Graphics">Graphics</a></li>
+                                                                                                                <li><a href="/podcast" alt="Podcasts">Podcasts</a></li>
+                                                                                                                <li><a href="/publication" alt="Publications">Publications</a></li>
+                                                                                                                <li><a href="/webcast" alt="Webcasts">Webcasts</a></li>
+                                                                        </ul>
+                
+
+                
+            </div>
+            <div class="footer-left-cell col-4 uk-width-1-4">
+                                                
+            </div>
+            <div class="footer-left-cell links-section">
+                <h4>Links</h4>
+                <ul>
+                    <li><a target="_blank" href="/about/linksdisclaimer" alt="Links Disclaimer Link">Links Disclaimer</a></li>
+                    <li><a target="_blank" href="http://prhome.defense.gov/NoFear/" alt="No FEAR Act Link">No FEAR Act</a></li>
+                    <li><a target="_blank" href="http://open.defense.gov/" alt="Open Government Link">Open Government</a></li>
+                    <li><a target="_blank" href="http://open.defense.gov/Transparency/FOIA.aspx" alt="FOIA Link">FOIA</a></li>
+                    <li><a target="_blank" href="https://www.usa.gov/" alt="USA Gov Link">USA Gov</a></li>
+                    <li><a target="_blank" href="http://www.dodig.mil/" alt="Inspector General Link">Inspector General</a></li>
+                    <li><a target="_blank" href="http://dodcio.defense.gov/DoD-Web-Policy/" alt="DoD Web Policy Link">Web Policy</a></li>
+                    <li><a target="_blank" href="http://www.dodig.mil/EEO/process.html" alt="EEO Link">EEO</a></li>
+                    <li><a target="_blank" href="http://www.sapr.mil/" alt="Sexual Assault Prevention Link">Sexual Assault Prevention</a></li>
+                    <li><a target="_blank" href="https://www.dimoc.mil/Portals/64/docs/DVI%20docs/DoD-VI-Records-Schedule.pdf?ver=2018-02-06-205026-927" alt="DVI Records Schedule Link">DVI Records Schedule</a></li>
+                    <li><a target="_blank" href="https://www.dimoc.mil/Portals/64/ExecSumm%20-%20VI%20Records%20Schedule%20-%20AUG%202019_1.pdf" alt="DVI Executive Summary Link">DVI Executive Summary</a></li>
+                    <li><a target="_blank"  href="https://www.govinfo.gov/app/details/USCODE-2009-title44/USCODE-2009-title44-chap31-sec3103" alt="Section 3103 Link">Section 3103</a></li>
+                </ul>
+
+
+            </div>
+
+            <div class="footer_logos_container footer-left-cell">
+
+                <div class="footer_logos_grid_2">
+                    <a class="uk-width-2-2 uk-margin-bottom" href="/podcast">
+                        <img src="/images/podcasts_logo_white.png" class="sub_footer_logos" alt="Podcasts Logo"></a>
+                    <a class="uk-width-2-2 uk-margin-bottom" href="/app">
+                        <img src="/images/mil_247_logo_white.png" class="sub_footer_logos" alt="Military 24/7 Logo"></a>
+                    <a class="uk-width-1-4 uk-margin-bottom uk-hidden-medium uk-hidden-large" style="display:block"></a>
+                    <a class="uk-width-1-4 uk-margin-bottom social-icon facebook-icon" href="http://www.facebook.com/dvids" target="_blank">
+                        <i class="sub_footer_logos fa fa-facebook-square" alt="Facebook Logo"></i></a>
+                    <a class="uk-width-1-4 uk-margin-bottom social-icon" href="http://www.twitter.com/DVIDShub" target="_blank">
+                        <i class="sub_footer_logos fa fa-twitter-square" alt="Twitter Logo"></i></a>
+
+
+                </div>
+            </div>
+
+        </div>
+        <div class="clear"></div>
+        <div class="uk-grid">
+            <div class="uk-width-medium-10-10">
+                <a href="https://www.defense.gov/" target="_blank"><img class="uk-align-center dma-logo-sub" src="/images/wargov-logo-footer.png" alt="US Deptartment of Defense Logo"></a>
+            </div>
+            <div class="uk-align-center" style="color: transparent;">
+                Version: 06a5c5f66b78d2f8e3a0b8e55081a5ef6cd19a65_2025-11-25T10:31:23            </div>
+        </div>
+    </div>
+</div> 
+<style>
+.sub_footer_logos.fa.fa-twitter-square{
+display: inline-block;
+  width: 0.88em;
+  height: 1em;
+  --svg: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath fill='%23000' d='M64 32C28.7 32 0 60.7 0 96v320c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64zm297.1 84L257.3 234.6L379.4 396h-95.6L209 298.1L123.3 396H75.8l111-126.9L69.7 116h98l67.7 89.5l78.2-89.5zm-37.8 251.6L153.4 142.9h-28.3l171.8 224.7h26.3z'/%3E%3C/svg%3E");
+  background-color: currentColor;
+  -webkit-mask-image: var(--svg);
+  mask-image: var(--svg);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+                }
+    </style>
+        </div><!--body_content-->
+
+        
+    </body>
+</html>
+
